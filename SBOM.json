@@ -1,0 +1,1595 @@
+{
+  "ai_training_evaluation_allowed": true,
+  "file_count": 176,
+  "files": [
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 89,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": ".gitignore",
+      "sha256": "253ed2561bed842e4dd4038c2643416be9efa8b9ddda8a68d3872e2624cf986c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3828,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "docs/notes.md",
+      "sha256": "7a0031a750871822284b7014ee8383bc95d2f2c69fe8649f1ce9c6b269127759",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 36,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/__init__.py",
+      "sha256": "c21c2ceeb2b3b60cc5c492141109932d706b74186d804f46df0a9a202193044b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3874,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/common.py",
+      "sha256": "90f6005991315041c3cb67e7794e8137433f5a88bbb97de3859387f799b8e2d4",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1213,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/config.py",
+      "sha256": "235bd05fdcef807fdcbb807b422e8d715c2bdf7a9516de3ab87e4b4a48217032",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1451,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/crane.py",
+      "sha256": "8b00671775bb771037c8ee1f6fb3149e6970ece4bc4005d243c71a7303350fdd",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1452,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/cutover.py",
+      "sha256": "85a4b37bdd961c490568a10cc520bcd45bde9eb52eb2e81ad66d616f5c3dd6fd",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 440,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/db.py",
+      "sha256": "a1c0c6e19d81158c5070dd484a2249353e4ce9743294eab22a0080c43da050a3",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1084,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/launcher.py",
+      "sha256": "93ebbbc0ef9568634b065f8ca024fe3107bfce2198b888adb698a48a817c038e",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5244,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/models.py",
+      "sha256": "f8dca81ec8110529c6246a4463efa59bbc95d625f76c7591aed4afa5cb5ba591",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1258,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/quota.py",
+      "sha256": "d6d73230e05753c057fa2f6bec3ae224963f745e5b979781f4f0d9a51deb788b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1750,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/reservation.py",
+      "sha256": "6edb9c4480c06cd112a5fc97c99971d4ddfd17e9b4007e565f3b8f458326b185",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4500,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/app/quayslot/seed.py",
+      "sha256": "6178b6573051e0304167022b886cef9115c88143d4e601deb21e7b92f27d79ee",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5644,
+      "generated_by": "hand-authored deterministic fixture",
+      "license": "CC-BY-4.0",
+      "path": "environment/app/quayslot/seed_data.json",
+      "sha256": "f864edbd0c74772db8b80722feb2dba25962e8d2b2de213bc2d411ddc05c11b6",
+      "source": "original synthetic fixture for order 16794"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2470,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/compose.yaml",
+      "sha256": "cd91ce81bc21442539f67e4d383b220e6d834a1c3b35f4366f05ffadfae3e385",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 556,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/Dockerfile",
+      "sha256": "f7ce63d721b4f09c2ee4bb7a3f6b50e917aa3f08613938da8693d2edfcf339d7",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 65,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/fixture.sha256",
+      "sha256": "795e64a90558254c681f0adc4bccfe571d3fac8a675adb15a36b3d06e3be29b2",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 11366,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/legacy/index.php",
+      "sha256": "96aedbfabe1e55107b7b72e3ef9d030add1239ac4c04dabbfeb7426f3be20dda",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "PHP Group; static-php-cli contributors",
+      "bytes": 11760444,
+      "generated_by": "unmodified static build",
+      "license": "PHP-3.01 AND MIT (static-php-cli build)",
+      "path": "environment/legacy/php-static",
+      "sha256": "e38adc7168f2045b5ff85aee9906b532287a603dfd6723637c3f20df0649442e",
+      "source": "https://dl.static-php.dev/static-php-cli/common/php-8.1.34-cli-linux-x86_64.tar.gz"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 509,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/legacy.Dockerfile",
+      "sha256": "9d7e2d54f187eb4e6f7d255daa7a93cc17d45e66f16634ec7b6bbcbb9661e96d",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 139,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "environment/requirements.txt",
+      "sha256": "945468365c4413306a2468b9e281a100079a8d6b549fc6b24e6779cbdd1691cd",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 13501,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/annotated_types-0.9.0-py3-none-any.whl",
+      "sha256": "aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0",
+      "source": "PyPI release wheel: annotated_types-0.9.0-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 134521,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/anyio-4.16.0-py3-none-any.whl",
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "source": "PyPI release wheel: anyio-4.16.0-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 127913,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MPL-2.0",
+      "path": "environment/wheels/certifi-2026.11.20-py3-none-any.whl",
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "source": "PyPI release wheel: certifi-2026.11.20-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 217807,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "34e261f78cb6ceaaa36f42f2613f4380d94d9c759a9c73c769ee6e0247364632",
+      "source": "PyPI release wheel: cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 126163,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/click-8.5.1-py3-none-any.whl",
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+      "source": "PyPI release wheel: click-8.5.1-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 25335,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "upstream wheel license (see SOURCES.md)",
+      "path": "environment/wheels/colorama-0.4.6-py2.py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "source": "PyPI release wheel: colorama-0.4.6-py2.py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 4137925,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "path": "environment/wheels/cryptography-44.0.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "404fdc66ee5f83a1388be54300ae978b2efd538018de18556dde92575e05defc",
+      "source": "PyPI release wheel: cryptography-44.0.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 94843,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/fastapi-0.115.6-py3-none-any.whl",
+      "sha256": "e9240b29e36fa8f4bb7290316988e90c381e5092e0cbe84e7818cc3713bcf305",
+      "source": "PyPI release wheel: fastapi-0.115.6-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 643313,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT AND PSF-2.0",
+      "path": "environment/wheels/greenlet-3.2.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "c8317d732e2ae0935d9ed2af2ea876fa714cf6f3b887a31ca150b54329b0a6e9",
+      "source": "PyPI release wheel: greenlet-3.2.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 37515,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/h11-0.16.0-py3-none-any.whl",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "source": "PyPI release wheel: h11-0.16.0-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 78784,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/httpcore-1.0.9-py3-none-any.whl",
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "source": "PyPI release wheel: httpcore-1.0.9-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 73517,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/httpx-0.28.1-py3-none-any.whl",
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "source": "PyPI release wheel: httpx-0.28.1-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 70668,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/idna-3.22-py3-none-any.whl",
+      "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+      "source": "PyPI release wheel: idna-3.22-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 7552,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/iniconfig-2.3.1-py3-none-any.whl",
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+      "source": "PyPI release wheel: iniconfig-2.3.1-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 140049,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "path": "environment/wheels/packaging-26.4-py3-none-any.whl",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "source": "PyPI release wheel: packaging-26.4-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 27082,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/pluggy-1.7.0-py3-none-any.whl",
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+      "source": "PyPI release wheel: pluggy-1.7.0-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 197934,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "LGPL-3.0-only",
+      "path": "environment/wheels/psycopg-3.2.3-py3-none-any.whl",
+      "sha256": "644d3973fe26908c73d4be746074f6e5224b03c1101d302d9a53bf565ad64907",
+      "source": "PyPI release wheel: psycopg-3.2.3-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 4210644,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "LGPL-3.0-only",
+      "path": "environment/wheels/psycopg_binary-3.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "7d784f614e4d53050cbe8abf2ae9d1aaacf8ed31ce57b42ce3bf2a48a66c3a5c",
+      "source": "PyPI release wheel: psycopg_binary-3.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 62600,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/pycparser-3.12-py3-none-any.whl",
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "source": "PyPI release wheel: pycparser-3.12-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 494865,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/pydantic-2.14.4-py3-none-any.whl",
+      "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+      "source": "PyPI release wheel: pydantic-2.14.4-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 2257712,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "488319076ec92908b91fc6265ce761f1d78748f69f85518564fd16bf333e1b70",
+      "source": "PyPI release wheel: pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 44972,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/PyMySQL-1.1.1-py3-none-any.whl",
+      "sha256": "4de15da4c61dc132f4fb9ab763063e693d521a80fd0e87943b9a453dd4c19d6c",
+      "source": "PyPI release wheel: PyMySQL-1.1.1-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 343083,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/pytest-8.3.4-py3-none-any.whl",
+      "sha256": "50e16d954148559c9a74109af1eaf0c945ba2d8f30f0a3d3335edde19788b6f6",
+      "source": "PyPI release wheel: pytest-8.3.4-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 3202464,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/SQLAlchemy-2.0.36-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "2519f3a5d0517fc159afab1015e54bb81b4406c278749779be57a569d8d1bb0d",
+      "source": "PyPI release wheel: SQLAlchemy-2.0.36-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 73225,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/starlette-0.41.3-py3-none-any.whl",
+      "sha256": "44cedb2b7c77a9de33a8b74b2b90e9f50d11fcf25d8270ea525ad71a25374ff7",
+      "source": "PyPI release wheel: starlette-0.41.3-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 45571,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "PSF-2.0",
+      "path": "environment/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "source": "PyPI release wheel: typing_extensions-4.16.0-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 14874,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "MIT",
+      "path": "environment/wheels/typing_inspection-0.4.5-py3-none-any.whl",
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "source": "PyPI release wheel: typing_inspection-0.4.5-py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 348210,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "upstream wheel license (see SOURCES.md)",
+      "path": "environment/wheels/tzdata-2026.6-py2.py3-none-any.whl",
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "source": "PyPI release wheel: tzdata-2026.6-py2.py3-none-any.whl"
+    },
+    {
+      "author": "upstream PyPI package maintainers",
+      "bytes": 62315,
+      "generated_by": "pip download (manylinux2014_x86_64, cp311)",
+      "license": "BSD-3-Clause",
+      "path": "environment/wheels/uvicorn-0.34.0-py3-none-any.whl",
+      "sha256": "023dc038422502fa28a09c7a30bf2b6991512da7dcdb8fd35fe57cfc154126f4",
+      "source": "PyPI release wheel: uvicorn-0.34.0-py3-none-any.whl"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3230,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac1/env.json",
+      "sha256": "91ed9390b412571524e9556eca951ecd33fba485d322e29202e0de9953f300ec",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 7470,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac2/grade.json",
+      "sha256": "9cbb74d16635891c0a86fdf631eeffb2eb531510c955a253c134ee05fae23200",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 672,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M01.patch",
+      "sha256": "1a75432ed6ca58cc1aa42cb208ef318de3ae1305e756d76205955d679a27a149",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 691,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M02.patch",
+      "sha256": "a049833cb8fe6c5144203d3ab33952512406f82539357c4535d4a9ba7a86cf45",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 790,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M03.patch",
+      "sha256": "430042d016cacce9804fe53ed8b5ca5bb10c275835655188d33899170bc5e9fc",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 790,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M04.patch",
+      "sha256": "8d31e37575876f82bf14545470ba0a3a9ed4b7751cc7c0cb8a7dd642e85bfb8f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 721,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M05.patch",
+      "sha256": "8186e9ff3eaa7874c56f43601ec12c74391a0da60c2c0f34eb65e73be08ff8eb",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 626,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M06.patch",
+      "sha256": "ef0301da3d383d406e2cae15dc53cb89f2071affd68f18c02a38e3f84bd03ae3",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 622,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M07.patch",
+      "sha256": "30ad43921020742a938d83b1231d3b9a5ef78a0ff5ae8bdd7642a774df2b09eb",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 514,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M08.patch",
+      "sha256": "c6e61b3e9deadfb3b66ef70af6c7f77d00402706a7ad59a2201f19e5360b4997",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 463,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M09.patch",
+      "sha256": "d6e962712ce4343b2353aea1489dc8ba471cf4956f305e176c947aa37ef5a714",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 558,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M10.patch",
+      "sha256": "5d56d38031158f02f2332861250d02dcee02c9e549a7502a7dfed6dcf779153f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 422,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M11.patch",
+      "sha256": "1981a729a563990c340ad4e658197e1a0257b69fd960613474b9ee85d6d18b2c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 561,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M12.patch",
+      "sha256": "18ad3313348f2df87541de9416f914b5aeec477548d1554b636763498f7d484a",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 475,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M13.patch",
+      "sha256": "d84c97b8cff3ab0fcb920c89e2250ff83bf5099ce9a0bff24fbdc2769c619be7",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 425,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M14.patch",
+      "sha256": "87eb5a94b0ce630bdb51292d45e6bfceb85931a4b12af063a190e774b780e015",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 507,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M15.patch",
+      "sha256": "ec5576df141094e727f460c81031529e517b8ca8d3afe56f8558a72edf055402",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 483,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M16.patch",
+      "sha256": "0eba59bd21213cefd4a9a63a3bb224b261650cf3d6811988dd8ed941c4659434",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 490,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M17.patch",
+      "sha256": "9c5b1c7d30a780d95e07543fa1a771a74cb5d37358571d2c667f991b0129cbbf",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 383,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M18.patch",
+      "sha256": "cfc670f779cc56dfa111a424fe10f7d275e3e64dfc5892213072b615e7c0b025",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 468,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M19.patch",
+      "sha256": "eddbe905e0fce0815aa4026f166a75764af9a97f5f0536aa761f9b94dfff7c36",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 539,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M20.patch",
+      "sha256": "ad9cb32e9b67671f32b613e0023e3a7d1f6e160c4662df867169a35031ec652b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 744,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M21.patch",
+      "sha256": "21544f33c735bef457ff41ccd71567435592a55d4a058ae0f9170de14df871bd",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 738,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M22.patch",
+      "sha256": "60612bc895a5a0046b0e64a06bd092faa4e903678ab1e9dc5c3d45fa9ec891e5",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 549,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M23.patch",
+      "sha256": "9c63c965f4abddbfeeea1f2a2e5d0849fe66165c78f97e9267d34e7b3aec447a",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 293,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/diffs/M24.patch",
+      "sha256": "618a4ad5c4f3dc577883d7b51f8791bd6e59dd223abc0d24d6545bf8e4556b75",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 14764,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac3/mutants.json",
+      "sha256": "12cf720b3dcd3b7c7afc8200bd5f62385ed28c196728fd8ac76ef9e914beb01c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 595,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac4/plan.json",
+      "sha256": "1c200664c9a57418455c4972cd4815a839b9cbda36f6afa61ab0c51bc0a5d838",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3861,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac5/audit.json",
+      "sha256": "ebe5c25627e3f4753ccc9f7421c996ba6dc411e423159c5333a2b5a0a5f84217",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2177,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac5/trial-grade.json",
+      "sha256": "4f7f873759319a9547d3a5904efbfdedd7d8629dd0ab34a4e67338e334d8fd99",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3364,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "evidence/ac5/trial.jsonl",
+      "sha256": "1c9eb3200a395e68e771ff05d4ae667914ec0061544b8e56b4a1bc8c38a66c65",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 16541,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "instruction.md",
+      "sha256": "fa92634c93c5422e93a2e7c525ae5db5244f0a8489119ee297c7374ce986cba6",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1091,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "LICENSE",
+      "sha256": "6c93f23f39c97211edab23a194316a743161994f7cdd989ac4e4217aa65a82a7",
+      "source": "original work for order 16794"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1611,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "NOTICE",
+      "sha256": "b3f90c014ceb90a1d6635e6a9ba50f63e8f9dd8dec3f54536e7637e818cba602",
+      "source": "original work for order 16794"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 6034,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "plan/checkpoints.jsonl",
+      "sha256": "4f7705e5be053802623bfffe610b13e9dd330e3017f339d323e37869d8267e6f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 335,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "plan/graph.mmd",
+      "sha256": "721e69af5b4c993a9ea10be9b785a66cb32195d12097b785e80df2d78b2b3c0b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5948,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "plan/milestones.md",
+      "sha256": "200f8fe90acb3cffdf3f3f3ffd942dde532e5afed6b7bc276a493b356292a679",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 7642,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "README.md",
+      "sha256": "75c413d02c6f6188fea424b6b59177a8ce94e03bb36209eee16b6ee1913938d3",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1465,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac1/cold-1.log",
+      "sha256": "bc57cc6f7b5149e141bbddf2b23092e3b84324da10f741c2d1488c48584744b3",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1465,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac1/cold-2.log",
+      "sha256": "c0ec746c94c6cf5c8b0f7a3bc5ea23d521db63dbcbcf3b207d210779fbe5e18b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1465,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac1/cold-3.log",
+      "sha256": "918bed7d291745d31408402c8159ba71fb69324064e7f191572e573510d43362",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3013,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac1/digest-1.json",
+      "sha256": "e9e3067acbaddf47f881547a486ef1acd9ae9310af5464919a60ca9c18d68e14",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3013,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac1/digest-2.json",
+      "sha256": "e9e3067acbaddf47f881547a486ef1acd9ae9310af5464919a60ca9c18d68e14",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3013,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac1/digest-3.json",
+      "sha256": "e9e3067acbaddf47f881547a486ef1acd9ae9310af5464919a60ca9c18d68e14",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2481,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_01_concurrency_quota.log",
+      "sha256": "8f29f781f1981838951347b85f259e00307aca861b5e40f0d553e8c43b72cf06",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2636,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_02_reschedule_cancel_idempotent.log",
+      "sha256": "a267ca407ec5f138a89347ee5b6e96ef168ece0ce2f23d3c765d39b9c514a001",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2553,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_03_priority_classes.log",
+      "sha256": "43257c8915b4cadb8e41dac9c83aec1f2ff07a0f2242b9a39ca7314872c3054b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2948,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_04_crane_capacity_overlap.log",
+      "sha256": "de66980d5c112e0f48ca8e96e0abfe0a896b36430f04066e7dec44bce578dc16",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2213,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_05_outbox_dualwrite.log",
+      "sha256": "211a211586e52c687b1f28e20486de6ad1f87a8c13a7c14cc43e33d3bf06ca94",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2512,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_06_compensate_rollback.log",
+      "sha256": "6f5fea2c49f9ecf19967e119eecd91b11f83fbcc2e867230bbccf4380eded5f0",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2693,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_07_shadow_compare.log",
+      "sha256": "bfe7ca79c2b6ef3078bc023780ddf2559a80224053aa6571376960a639183a6a",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2457,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_08_cutoff_crossday.log",
+      "sha256": "2218fd4d9270db91a753beb714d0f48c0aa8883ac405b401fd9664107333d4a3",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2386,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_09_tenant_auth.log",
+      "sha256": "d315b13b0c679120fe7aaec01d00571614dcf92c763595d2c0bbe1e269fbbc23",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2467,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/empty-test_10_restart_recovery.log",
+      "sha256": "02d5c8b61b636f86c317e60e88afb44cbba04e9016a466ed7a0455bac47b047e",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1183,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_01_concurrency_quota.log",
+      "sha256": "4286649daa8f2957e3353128a5264df93ac9d2a962f658d2f683f5a8fc89b64c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1235,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_02_reschedule_cancel_idempotent.log",
+      "sha256": "35be9dc7066779cac5131dd74bd69b565d81560845a23de577f73aedf79b3419",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1186,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_03_priority_classes.log",
+      "sha256": "51ee7a61d3680c665d049a6ca3d23a92a737dd15bb28498c79f4dddbd73f24f1",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1282,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_04_crane_capacity_overlap.log",
+      "sha256": "b896892848e0aab867030b6dc4d34de76c5565f105e7691fcefb6aa650c1380e",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1201,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_05_outbox_dualwrite.log",
+      "sha256": "06c56ea0032e4ec7b7cea3cb8cd43e5ce4e17fb22ff2aaff54e2e10fe5a439d2",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1214,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_06_compensate_rollback.log",
+      "sha256": "f21899e1af0b418d841306c78707fc5c4f976555e7058ef3406c5d97002147c8",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1278,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_07_shadow_compare.log",
+      "sha256": "6c626d65747d8521f94930b2cf57a990a2d8bdf592ef3b32370ddc1947ddc43e",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1215,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_08_cutoff_crossday.log",
+      "sha256": "26e26d4fbce42da89ddd1f8f73fcc2b166ef89285f9221f43dbe566825f5944c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1192,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_09_tenant_auth.log",
+      "sha256": "50a9789be2e32a1b52758715a8e4454ab3af6003ca80acba7febd24a46a50ceb",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1205,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/reference-test_10_restart_recovery.log",
+      "sha256": "e08e0993934f34911a46d46577f528722e20292e4e68a8e4c8623bf4b7bcac3d",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 108,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac2/rerun.log",
+      "sha256": "74f777afbbe282e7e10557c3c534347bb8f6bc99c41cd9a05199d7dee4c06ff5",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 244,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M01.log",
+      "sha256": "3369c2d1f45d558c19097bdf2452f76aa33ef42c2984508c67c56e0673bd4e90",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 714,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M02.log",
+      "sha256": "8e6a04a6191e46fae0d724c332d8023642be0c15eebcac94f1773be86e3825c8",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 248,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M03.log",
+      "sha256": "768c31828ee9fd4d766968f4cdbba0dbaa7964a58e34e4334f104027406b2588",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 248,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M04.log",
+      "sha256": "a2339c85dbf6e77d944ed5bb1ca0fdbefd10b8b467b4a1c97f6b4ef65346be3b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 243,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M05.log",
+      "sha256": "35fbcf8abc29995498785862a774507ee0a6f8c32e0200d6ea1639208ee0e664",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 367,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M06.log",
+      "sha256": "dc730f0f32586898b08ba41a5cf36a4bbfad7a032b512a9455ecdcfa67960878",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 255,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M07.log",
+      "sha256": "898185e5286d6ac5647dfa28ba64d4e170ffe126e38dc75c245e58db4f561610",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 372,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M08.log",
+      "sha256": "0cc73c7f9b6f043565225c16f2e4faddfcb030e1ad6ae8d0a4ba2fbf9e1933e6",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 243,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M09.log",
+      "sha256": "df8da1e242c20dce4f9e84be358e67dda8e0e0fd3b308bdc7f6e5a46a4511665",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 372,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M10.log",
+      "sha256": "2f6939e18c6e6cd8c32e798e66b441fe926240534c36d597664b988fe89b4230",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 274,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M11.log",
+      "sha256": "e45d0bdd132046bcd782d8eb3f1adb2a9db72ad62ab91900221cae149c3ac15e",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 246,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M12.log",
+      "sha256": "c7c6f7f7f0f08bf56911d1bb1b9eb5dd41f593420d1652d0b879c2ab782c4eba",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 261,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M13.log",
+      "sha256": "5ce127e26fa650fe058b4c8770357a1a32b082275dc211c51a05dc466e89ec6f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 261,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M14.log",
+      "sha256": "0b5903ed347921bef8460077ca3289785426da9601f2faacc3c4a52a54aa8e4b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 246,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M15.log",
+      "sha256": "c7c6f7f7f0f08bf56911d1bb1b9eb5dd41f593420d1652d0b879c2ab782c4eba",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 342,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M16.log",
+      "sha256": "26bc1474be0f90b51f9d96577507b346078683d62c1b706811b20cb5826d818c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 255,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M17.log",
+      "sha256": "5829dbc584b054af885c7954927872e36a616295dc224856d91ade6946eccad9",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 260,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M18.log",
+      "sha256": "7230cd869185cc1a5452794f85ef2c75e54de7175f30b0d969e24f1b32f63105",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 329,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M19.log",
+      "sha256": "62993c9f4e35f2f8fb8c49add827d135426a61f609fda8969a7dd67f5397bd1b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 250,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M20.log",
+      "sha256": "b2882373048b1299c7dade58d6929ad65e041c194a969cce9816bfb2da720a84",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 333,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M21.log",
+      "sha256": "cc202a8a93e7a0b30027cd8700411be51cfee34b0a82d186e49d510d7ef1a221",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 339,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M22.log",
+      "sha256": "43557a993ae6b725f058bca83e3ea95029707c96a942308375c655655ddff10b",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 246,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M23.log",
+      "sha256": "0e7997b4b7d564fd69af5656fc767c1ba2ddd3e6d501718afed81509897d1545",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 245,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/M24.log",
+      "sha256": "869f86bc844a2ed612cc1a57d439e714a215e67881f469bdc2ac9ccbf462b1ef",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3134,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "reports/ac3/run.log",
+      "sha256": "76dfcfce701e6784fb136f2e024dcaf5096a59e49dcc7e1902dcbb41906be1d9",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 15315,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "solution/files/crane.py",
+      "sha256": "da91b936df1f688890869a0254c3be99ae0eca9ac757952e335685e81f159f6f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 14170,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "solution/files/cutover.py",
+      "sha256": "a53af5d61838d09526a4923cb4f93873965b602e6f7bc5ab62d4584cb39e637f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 7198,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "solution/files/quota.py",
+      "sha256": "fb5cda3b381bcd1d0f1a6b28db1607b730b677c67dbc09735672fb5a72f86b98",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 15639,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "solution/files/reservation.py",
+      "sha256": "f9f3ba120627bc8527a4b064478108af2377292d84c5d6419c407468fdb729e1",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 54376,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "solution/reference.patch",
+      "sha256": "3ef1cd4b36d568fda01f6e3998e358e1d7ccdd2ea9459d7e308db146b959eb55",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 986,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "solution/solve.sh",
+      "sha256": "a4eb451ae5a047980bcb38e37e3abbc6e3683432ed913ae0320729f7266451de",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4972,
+      "generated_by": "written for this task",
+      "license": "CC-BY-4.0",
+      "path": "SOURCES.md",
+      "sha256": "5f1b1f9e29524075bcda12c40c688d6238492f9ec919955301c236aee4b7a731",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 662,
+      "generated_by": "written for this task",
+      "license": "MIT",
+      "path": "task.toml",
+      "sha256": "3e5a94a02e38f0ec082d06f1b2c32cdd0564a869a306d62d8cf0003dcce39ea3",
+      "source": "original work for order 16794"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2300,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/conftest.py",
+      "sha256": "dd53eef19aee01db9873ffd0a205d3de3919592c1f2ebcd902b354fdae299907",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3528,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/qhelpers.py",
+      "sha256": "7b179fb3559457beef49ca4d3728ea55090197b07ca6e2add232d6ae2f8a321c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 781,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test.sh",
+      "sha256": "042e51f5113529cfee4ccaa2d2002af501d20d372757cbf6354880c4b2d54541",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2784,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_01_concurrency_quota.py",
+      "sha256": "83dc66a774167aff2d1f72721741f70b5ddd6017a829b627c391360431fac1ba",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4142,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_02_reschedule_cancel_idempotent.py",
+      "sha256": "8936742759addac0ec990ebf212839890b8a43aa04c17e8317d3cc4bef9b2047",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4090,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_03_priority_classes.py",
+      "sha256": "322e3a2291809c0fa9e3ca7742039f6ba71d41f5694c8e295a8caad00afe11c7",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4835,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_04_crane_capacity_overlap.py",
+      "sha256": "5d3b61691b49632112ade755e9d51a7497aa210f9975eef55443f2559d3440f3",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4245,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_05_outbox_dualwrite.py",
+      "sha256": "f588873101da726f6c75c84cb3503411441928b5685d85fcb494f19352c42f9f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5804,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_06_compensate_rollback.py",
+      "sha256": "c1fd0439b07306b1bc1351f5cfe8b17ea0085e85c38cc673a0201991afdd44f0",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3797,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_07_shadow_compare.py",
+      "sha256": "919708d147c2013cc6e96a318c84cf44794f4280143c54d76891ef6565a17f17",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 2789,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_08_cutoff_crossday.py",
+      "sha256": "346fde6ccf44adfe03e598cf999b85d451c57953885613f51cc3897c57de799c",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4190,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_09_tenant_auth.py",
+      "sha256": "84ae21be79ae4d84f56351c69bb078c46ba6a410bb1c99f2489bf292a6baa33d",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4267,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tests/test_10_restart_recovery.py",
+      "sha256": "c6821c1ba638c1f52dde6f52704491e4c6ca20f725e4ba41ecd5eba3f1936cde",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 11715,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/audit_trial.py",
+      "sha256": "f0236a6ca0f9db3fc8bd3518bfd27b693f1d85b16ccd03e4add6a6c347b49997",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 1520,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/build_dist.py",
+      "sha256": "2f99ba243522f6f968963b086578dc17511c773e42ccc0d65d97567b99d1f90e",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5088,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/build_sbom.py",
+      "sha256": "512003a581d9552a717427076559df4f3a175795170faf3f9022439986bbf956",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 6506,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/check_plan.py",
+      "sha256": "7a85107d060b1f5b3dfcb322b2cac80c31d539af9a77e443a4e2b42c057f4cb8",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5170,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/check_rights.py",
+      "sha256": "552f854ffde757e08f0df7495a28c5a2c62ea7e7a320065e5b777b8143b7e895",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4708,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/common.py",
+      "sha256": "45e1c422499bc351366b87d8c024f10b2bc962927db9a408a89c05bd67c4178f",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3550,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/fixture_digest.py",
+      "sha256": "87f88f41324f4a5190930335cee417fd5999314ebd9c7fff7e039e5b142a96a8",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 3695,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/grade_matrix.py",
+      "sha256": "6ba6457cd4611b142648d04e85c8fb424fa10b68b402b8707f9bde57b0092498",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 172,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/grade_matrix.sh",
+      "sha256": "63dbd012f61d958285fa9ace8111c682a8b8b4f1ed66ca7d9c37f18039c6b4f9",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 241,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/infra_up.sh",
+      "sha256": "62cf16b1825c9674354e1e6d7b7ee2d767c929615691abf13d1ed9d41b4c21cc",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 10402,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/mutants.py",
+      "sha256": "f5be88b5c83fc963db8830470dbc81872e34568220e451a64fdcde6768f5ba71",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 5006,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/run_mutants.py",
+      "sha256": "9a7319e81db3d4a661f1d6e65c12329a477fb865f34de8069c33a04c6cf8ba77",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 171,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/run_mutants.sh",
+      "sha256": "28d20fe77734a06e14e4b1f4650fb9eb83d81874dfed75c1d6fb3f1e2073aedd",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 4133,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/verify_env.py",
+      "sha256": "a7c0d061247fa5a7be79c036b240ae1337ca82613b9a1451f689a0c843e5a93a",
+      "source": "original work for order 16794 (this delivery)"
+    },
+    {
+      "author": "AlpineForge delivery",
+      "bytes": 139,
+      "generated_by": "written/generated for this task",
+      "license": "MIT",
+      "path": "tools/verify_env.sh",
+      "sha256": "41fdfa7a7e30d0f2cf50b3a3580b51c4d6e3958c9ea16c6e36fda5f2e2fe254c",
+      "source": "original work for order 16794 (this delivery)"
+    }
+  ],
+  "generated_at": "2026-12-28T14:12:17Z",
+  "hash_policy": "text files are hashed with CRLF normalized to LF; binary files (wheels, static PHP, images, archives) are hashed raw",
+  "license_summary": "Original code MIT; docs/data/evidence CC BY 4.0; third-party components keep upstream licenses",
+  "project": "QuaySlot migration Harbor task environment (order 16794)",
+  "sbom_version": "1"
+}
